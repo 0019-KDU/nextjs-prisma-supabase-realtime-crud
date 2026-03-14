@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la /d/coding_mat/nextjs-prisma-supabase-realtime-crud/*.css)"
+    ]
+  }
+}
